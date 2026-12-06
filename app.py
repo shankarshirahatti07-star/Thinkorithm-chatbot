@@ -239,4 +239,4 @@ if text or uploaded:
 
     if used_camera:
         # reset the camera widget so the old photo is not attached again
-        st.session_state.cam_key += 1
+        st.session_state.cam_key += 1 
